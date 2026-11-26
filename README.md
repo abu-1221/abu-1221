@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Abu
 
-<!--
-**abu-1221/abu-1221** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT student and builder from Tamil Nadu, India. I make web and mobile apps, and I run a small software company, **I-TECH**.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Billing and POS tools (Flask, Flutter)
+- Budget and personal finance apps (Java, Android, PWA)
+- Web apps with React, TypeScript and Next.js
+
+## Skills
+
+`HTML` `CSS` `JavaScript` `TypeScript` `React` `Python` `Flask` `Dart` `Flutter` `Java`
+
+## Projects
+
+- [DayLeft](https://github.com/abu-1221/dayleft): daily budget tracker, works offline ([web app](https://abu-1221.github.io/dayleft/))
+- [BillMaster Pro](https://github.com/abu-1221/billmaster-pro-master): billing and invoicing with a Flask backend
+- [Mobile POS and billing app](https://github.com/abu-1221/Flutter-billing-app): built with Flutter
+- [Personal portfolio](https://github.com/abu-1221/personal-portfolio)
+
+## I-TECH
+
+My software company: [auvori-studio.pages.dev](https://auvori-studio.pages.dev/)
