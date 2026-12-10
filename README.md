@@ -1,24 +1,23 @@
 # Hi, I'm Abu
 
-IT student and builder from Tamil Nadu, India. I make web and mobile apps, and I run a small software company, **I-TECH**.
+I build web apps and business software for institutes and small businesses: ERP, attendance, dashboards, billing, plus websites and Android apps. Based in Tamil Nadu, India. I run a small software studio, **I-TECH**.
+
+## Live work
+
+- **SACDC Institute website and portal** - course pages, admission enquiry, student portal login and the Android app: [sacdc-academy.vercel.app](https://sacdc-academy.vercel.app)
+- **I-TECH software studio site**: [auvori-studio.pages.dev](https://auvori-studio.pages.dev)
 
 ## What I build
 
-- Billing and POS tools (Flask, Flutter)
-- Budget and personal finance apps (Java, Android, PWA)
-- Web apps with React, TypeScript and Next.js
+- Business web apps: ERP, attendance, inventory, billing and role-based dashboards
+- Websites: fast, mobile-first, clean design
+- Android apps from the same web codebase
+- Small tools: **DayLeft** (daily budget tracker that works offline) and **BillMaster Pro** (billing and invoicing with a Flask backend)
 
-## Skills
+## Stack
 
-`HTML` `CSS` `JavaScript` `TypeScript` `React` `Python` `Flask` `Dart` `Flutter` `Java`
+HTML, CSS, JavaScript, React, Node.js, PHP, Python, MySQL, Flutter, Android
 
-## Projects
+## Find me
 
-- [DayLeft](https://github.com/abu-1221/dayleft): daily budget tracker, works offline ([web app](https://abu-1221.github.io/dayleft/))
-- [BillMaster Pro](https://github.com/abu-1221/billmaster-pro-master): billing and invoicing with a Flask backend
-- [Mobile POS and billing app](https://github.com/abu-1221/Flutter-billing-app): built with Flutter
-- [Personal portfolio](https://github.com/abu-1221/personal-portfolio)
-
-## I-TECH
-
-My software company: [auvori-studio.pages.dev](https://auvori-studio.pages.dev/)
+- Freelancer: [freelancer.com/u/mabubackers](https://www.freelancer.com/u/mabubackers)
