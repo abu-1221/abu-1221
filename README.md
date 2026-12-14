@@ -20,6 +20,6 @@ HTML, CSS, JavaScript, React, Node.js, PHP, Python, MySQL, Flutter, Android
 
 ## Find me
 
-- Portfolio: [abu-1221.github.io/abu-1221](https://abu-1221.github.io/abu-1221)
-- Portfolio (classic): [abu-1221.github.io/personal-portfolio](https://abu-1221.github.io/personal-portfolio/)
+- Portfolio: [abu-1221.github.io/personal-portfolio](https://abu-1221.github.io/personal-portfolio/)
+- Portfolio (profile page): [abu-1221.github.io/abu-1221](https://abu-1221.github.io/abu-1221)
 - Freelancer: [freelancer.com/u/mabubackers](https://www.freelancer.com/u/mabubackers)
