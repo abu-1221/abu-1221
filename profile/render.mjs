@@ -205,7 +205,7 @@ const GLYPHS = {
 
 // ---------------------------------------------------------------- photo grid
 
-const PHOTO = 40;
+const PHOTO = 48;
 const photoShades = {
   light: ['#FBE3DF', '#F7C6BF', '#F0928A', '#E8615C', '#E1141A', '#A20C11', '#5E060A'],
   dark: ['#3A0D10', '#5A0D12', '#8A1218', '#B31419', '#E1141A', '#FF6A6E', '#FFC2C4'],
@@ -217,19 +217,30 @@ const photoCells = await (async () => {
     .removeAlpha()
     .raw()
     .toBuffer({ resolveWithObject: true });
+
+  const lum = [];
+  for (let i = 0; i < raw.length; i += 3) {
+    lum.push(0.299 * raw[i] + 0.587 * raw[i + 1] + 0.114 * raw[i + 2]);
+  }
+  // Stretch the tones across the photo's own range, so a face shot with a light
+  // wall behind it still separates eyes, nose and mouth into distinct squares.
+  const sorted = [...lum].sort((a, b) => a - b);
+  const lo = sorted[Math.floor(sorted.length * 0.02)];
+  const hi = sorted[Math.floor(sorted.length * 0.98)];
+
   const cells = [];
   for (let y = 0; y < PHOTO; y++) {
     for (let x = 0; x < PHOTO; x++) {
-      const i = (y * PHOTO + x) * 3;
-      const r = raw[i];
-      const g = raw[i + 1];
-      const b = raw[i + 2];
+      const p = y * PHOTO + x;
+      const r = raw[p * 3];
+      const g = raw[p * 3 + 1];
+      const b = raw[p * 3 + 2];
       const max = Math.max(r, g, b);
       const min = Math.min(r, g, b);
       const sat = max ? (max - min) / max : 0;
-      const L = 0.299 * r + 0.587 * g + 0.114 * b;
-      const empty = L > 168 && sat < 0.2;
-      const d = 6 - Math.min(6, Math.floor((L / 256) * 7));
+      const empty = lum[p] > 168 && sat < 0.2;
+      const v = Math.min(1, Math.max(0, (lum[p] - lo) / Math.max(hi - lo, 1e-6)));
+      const d = 6 - Math.min(6, Math.floor(v * 7));
       cells.push({ x, y, empty, d });
     }
   }
@@ -246,17 +257,17 @@ async function headerCard(theme) {
   let out = '';
 
   // photo as a 40x40 grid
-  const CELL = 8.3;
-  const GAP = 1;
+  const CELL = 7.2;
+  const GAP = 0.8;
   const PX = 40;
-  const PY = 26;
+  const PY = 18;
   for (let i = 0; i < photoCells.length; i++) {
     const cell = photoCells[i];
     const x = PX + cell.x * (CELL + GAP);
     const y = PY + cell.y * (CELL + GAP);
     const fill = cell.empty ? p.empty : photoShades[theme][cell.d];
-    const delay = (i * 0.0016).toFixed(3);
-    out += `<rect class="pop" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${CELL}" height="${CELL}" rx="1.7" fill="${fill}" style="animation-delay:${delay}s"/>`;
+    const delay = (i * (2 / photoCells.length)).toFixed(3);
+    out += `<rect class="pop" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${CELL}" height="${CELL}" rx="1.3" fill="${fill}" style="animation-delay:${delay}s"/>`;
   }
 
   // name in a 5x7 pixel font on a grid of squares
