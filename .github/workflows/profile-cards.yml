@@ -37,7 +37,9 @@ jobs:
       - name: Fetch numbers
         run: node profile/fetch.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: add a repo secret named PROFILE_TOKEN (a personal access token
+          # with repo scope) to count private repos and private contributions too.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Render cards
         run: node profile/render.mjs
