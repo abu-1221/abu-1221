@@ -1,0 +1,16 @@
+{
+  "name": "abu-1221-profile-cards",
+  "private": true,
+  "type": "module",
+  "description": "Animated SVG cards for the abu-1221 GitHub profile README",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}
