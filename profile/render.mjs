@@ -748,12 +748,10 @@ for (const { name, builder } of cards) {
   }
 }
 
+// One line, no whitespace inside <picture>: stray text nodes there get the link
+// underline drawn as a small dash under the card.
 function picture(name, alt, width) {
-  return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg">
-  <img alt="${esc(alt)}" src="profile/cards/${name}-light.svg" width="${width}">
-</picture>`;
+  return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg"><img alt="${esc(alt)}" src="profile/cards/${name}-light.svg" width="${width}"></picture>`;
 }
 
 const readme = [];
