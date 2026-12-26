@@ -1,0 +1,177 @@
+{
+  "username": "abu-1221",
+  "name": "M. ABU BACKER SIDDIQUE",
+  "nameLines": [
+    "M. ABU BACKER",
+    "SIDDIQUE"
+  ],
+  "role": "MSc Computer Science student · Full-stack developer · Founder of I-TECH",
+  "location": "Tiruchirappalli, Tamil Nadu, India",
+  "avatar": {
+    "file": "assets/avatar.jpg"
+  },
+  "about": [
+    {
+      "message": "SACDC IMS: admissions, attendance and fee receipts in production",
+      "date": "2026-12-26"
+    },
+    {
+      "message": "learning Prisma, Postgres and TypeScript properly",
+      "date": "2026-12-20"
+    },
+    {
+      "message": "shipped JMC EDU, an attendance and marks ERP for my college",
+      "date": "2026-12-18"
+    },
+    {
+      "message": "started MSc Computer Science at Jamal Mohamed College",
+      "date": "2026-07-15"
+    }
+  ],
+  "stack": [
+    "python",
+    "javascript",
+    "typescript",
+    "react",
+    "nextdotjs",
+    "nodedotjs",
+    "flask",
+    "postgresql",
+    "mysql",
+    "prisma",
+    "android",
+    "flutter",
+    "html5",
+    "css",
+    "php",
+    "git"
+  ],
+  "projects": [
+    {
+      "name": "SACDC IMS",
+      "description": "Institute management system: admissions, batches, attendance and fees.",
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "tags": [
+        "React",
+        "Node",
+        "Prisma"
+      ],
+      "url": "https://sacdc-academy.vercel.app"
+    },
+    {
+      "name": "JMC EDU",
+      "description": "Attendance and marks ERP for Jamal Mohamed College, six roles.",
+      "language": "JavaScript",
+      "color": "#f1e05a",
+      "tags": [
+        "ERP",
+        "PostgreSQL"
+      ],
+      "url": "https://edutrack-two-mauve.vercel.app"
+    },
+    {
+      "name": "JMC-Test",
+      "description": "Placement assessment portal: tests, scoring, rankings, certificates.",
+      "language": "Python",
+      "color": "#3572A5",
+      "tags": [
+        "Flask",
+        "MySQL"
+      ],
+      "url": "https://jmc-test-version-10.vercel.app"
+    },
+    {
+      "name": "BDU EDU",
+      "description": "Attendance and marks ERP for Bharathidasan University.",
+      "language": "JavaScript",
+      "color": "#f1e05a",
+      "tags": [
+        "ERP",
+        "MySQL"
+      ],
+      "url": "https://bduschool.vercel.app"
+    },
+    {
+      "name": "DPDP consent register",
+      "description": "Consent records and one-click audit reports for India's DPDP Act.",
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "tags": [
+        "React",
+        "Node"
+      ],
+      "url": "https://dpdp-consent-register.vercel.app"
+    },
+    {
+      "name": "I-TECH",
+      "description": "Software studio site: ERP, websites and Android apps for institutes.",
+      "language": "JavaScript",
+      "color": "#f1e05a",
+      "tags": [
+        "React",
+        "Cloudflare"
+      ],
+      "url": "https://auvori-studio.pages.dev"
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://instagram.com/abu_12_21",
+      "handle": "@abu_12_21"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/abu-1221",
+      "handle": "@abu-1221"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/m-abu-backer-siddique-1221-/",
+      "handle": "M. Abu Backer Siddique"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:siddique2k6@gmail.com",
+      "handle": "siddique2k6@gmail.com"
+    }
+  ],
+  "portfolio": "https://abu-1221.github.io/personal-portfolio/",
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ],
+      "accent": "#E1141A",
+      "empty": "#F1E2DD"
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ],
+      "accent": "#FF5A5E",
+      "empty": "#24100F"
+    }
+  }
+}
